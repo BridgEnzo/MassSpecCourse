@@ -1,5 +1,5 @@
 // Généré par tools/precache.mjs : ne pas modifier à la main.
-const VERSION = '14a6eca60bbc';
+const VERSION = '5998bdc7d7ee';
 const PRECACHE = [
   "./",
   "./css/aimant.css",
