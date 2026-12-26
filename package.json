@@ -1,0 +1,20 @@
+{
+  "name": "massspeccourse",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node tests/masse.test.js && node tests/pwa.test.js",
+    "precache": "node tools/precache.mjs",
+    "test:navigateur": "node tests/navigateur.test.js"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright": "^1.65.1"
+  },
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BridgEnzo/MassSpecCourse.git"
+  }
+}
