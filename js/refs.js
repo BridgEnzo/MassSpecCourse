@@ -1,7 +1,8 @@
 // =====================================================================
-//  Références bibliographiques. Notices contrôlées sur Crossref le 26/12/2026 :
-//  aston1919, paul1953, mclafferty1959, munson1966, yost1978, stafford1984, konermann2013.
-//  Les autres notices sont usuelles mais n'ont pas été recontrôlées une par une.
+//  Références bibliographiques. Les 28 notices d'articles (auteurs, année, revue,
+//  volume, pages, DOI) ont été contrôlées le 26/12/2026 : 25 sur Crossref ;
+//  comisarow1974, roepstorff1984 et gabelica2019 sur d'autres catalogues.
+//  Manuels : seul hoffmannFr a été contrôlé (éditeur) ; les ISBN des autres sont à vérifier.
 // =====================================================================
 export const REFS = {
   // ---------------- manuels ----------------
